@@ -5,15 +5,6 @@ single-ionization cross sections of atomic hydrogen by bare-ion impact (CDW-EIS,
 semiempirical). Everything runs in the visitor's browser — **no server-side software, no Python,
 no database**. Same look & feel as the ion-track-mc page of the group (navy/amber family style).
 
-## Deployment (for the webmaster)
-
-Copy this folder to the web server, e.g. as `https://www.ifir-conicet.gov.ar/acsnn/`,
-**except the `dev_tools/` subdirectory — do NOT upload `dev_tools/`** (developer scripts and
-source data, not needed by the website). That's all.
-Any static web server (Apache, nginx, IIS, institutional CMS file area) works.
-
-To test locally: double-click `index.html`.
-
 ### Language
 The page is bilingual (English / Spanish) with an ES/EN switch (flags) in the top-right corner.
 The default language is Spanish (as in the ion-track-mc page); the visitor's last choice is remembered,
